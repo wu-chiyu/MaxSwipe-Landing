@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="110" y1="40" x2="950" y2="1010" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#43e6b0"/><stop offset="0.42" stop-color="#16bcc6"/><stop offset="0.78" stop-color="#2f80ef"/><stop offset="1" stop-color="#5566f2"/></linearGradient>
+    <radialGradient id="gTL" cx="0.26" cy="0.16" r="0.72"><stop offset="0" stop-color="#ffffff" stop-opacity="0.30"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gBR" cx="0.84" cy="0.90" r="0.72"><stop offset="0" stop-color="#7a5cf5" stop-opacity="0.50"/><stop offset="1" stop-color="#7a5cf5" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gTR" cx="0.92" cy="0.12" r="0.5"><stop offset="0" stop-color="#34e6cf" stop-opacity="0.40"/><stop offset="1" stop-color="#34e6cf" stop-opacity="0"/></radialGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf0f6"/></linearGradient>
+    <linearGradient id="cblue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bcd4ff"/><stop offset="1" stop-color="#7ea6f0"/></linearGradient>
+    <linearGradient id="clite" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe1a8"/><stop offset="1" stop-color="#eebf6e"/></linearGradient>
+    <linearGradient id="chip" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7df93"/><stop offset="1" stop-color="#b98f2c"/></linearGradient>
+    <linearGradient id="pocket" x1="0" y1="556" x2="0" y2="900" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1f4f86"/><stop offset="1" stop-color="#102a4d"/></linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <rect width="1024" height="1024" fill="url(#gTL)"/>
+  <rect width="1024" height="1024" fill="url(#gTR)"/>
+  <rect width="1024" height="1024" fill="url(#gBR)"/>
+  <g transform="translate(6 120) rotate(-8 512 512) translate(512 512) scale(1.14) translate(-512 -512)">
+    <g transform="rotate(-16 512 648)"><rect x="244" y="356" width="496" height="330" rx="36" fill="url(#cblue)"/></g>
+    <g transform="rotate(15 512 662)"><rect x="312" y="376" width="496" height="330" rx="36" fill="url(#clite)"/></g>
+    <g transform="rotate(-3 512 470)">
+      <rect x="268" y="270" width="500" height="360" rx="40" fill="#08203a" opacity="0.18"/>
+      <rect x="262" y="262" width="500" height="360" rx="40" fill="url(#card)"/>
+      <rect x="360" y="372" width="152" height="114" rx="20" fill="url(#chip)"/>
+      <path d="M360 429 h152 M436 372 v114" stroke="#9a7723" stroke-opacity="0.5" stroke-width="5" fill="none"/>
+      <g stroke="#1f8fd4" stroke-width="19" fill="none" stroke-linecap="round" opacity="0.92"><path d="M548 396 a54 54 0 0 1 0 66"/><path d="M588 372 a86 86 0 0 1 0 114"/></g>
+    </g>
+    <rect x="-40" y="556" width="1104" height="700" rx="64" fill="url(#pocket)"/>
+    <rect x="0" y="556" width="1024" height="5" rx="2.5" fill="#ffffff" opacity="0.22"/>
+    <rect x="40" y="566" width="944" height="6" rx="3" fill="#06182f" opacity="0.34"/>
+    <g transform="translate(690 338)">
+      <circle r="52" fill="#10bd7d"/>
+      <circle r="52" fill="none" stroke="#ffffff" stroke-opacity="0.24" stroke-width="3"/>
+      <path d="M-23 2 l15 17 l31 -36" stroke="#ffffff" stroke-width="14" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>

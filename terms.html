@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Terms of Use · 使用條款 — MaxSwipe 碌邊張</title>
+<script>
+/* Set theme + language ASAP to avoid flash. Reads ?lang/?theme, else localStorage, else defaults. */
+(function(){
+  var p = new URLSearchParams(location.search);
+  var lang = p.get('lang'); if(!lang){ try{ lang = localStorage.getItem('hkcc_lang'); }catch(e){} }
+  lang = (lang === 'zh-HK' || lang === 'zh') ? 'zh' : 'en';
+  var theme = p.get('theme'); if(!theme){ try{ theme = localStorage.getItem('hkcc_theme'); }catch(e){} }
+  theme = (theme === 'light') ? 'light' : 'dark';
+  var r = document.documentElement;
+  r.setAttribute('data-lang', lang);
+  r.setAttribute('data-theme', theme);
+  r.setAttribute('lang', lang === 'zh' ? 'zh-Hant' : 'en');
+  if(p.get('embed') === '1') r.setAttribute('data-embed','1'); /* shown inside landing modal */
+})();
+</script>
+<style>
+  :root{
+    --bg:#0f1115; --panel:#171a21; --panel2:#1f2430; --line:#2a3140;
+    --txt:#e8ecf3; --muted:#9aa4b5; --accent:#37d39b; --accent2:#4d8dff;
+  }
+  [data-theme="light"]{
+    --bg:#eceff4; --panel:#ffffff; --panel2:#f5f7fb; --line:#e3e7ef;
+    --txt:#171c24; --muted:#6a7484; --accent:#13a673; --accent2:#2f6dd0;
+  }
+  *{ box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  html,body{ margin:0; padding:0; }
+  body{
+    background:var(--bg); color:var(--txt);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue","PingFang HK","Microsoft JhengHei",sans-serif;
+    line-height:1.65; -webkit-font-smoothing:antialiased;
+    transition:background .3s ease, color .3s ease;
+  }
+  [data-lang="en"] .l-zh{ display:none; }
+  [data-lang="zh"] .l-en{ display:none; }
+  /* embed mode: hide standalone chrome when shown inside the landing-page modal */
+  [data-embed] .topbar{ display:none; }
+  [data-embed] .wrap{ padding-top:22px; }
+  .topbar{
+    position:sticky; top:0; z-index:20;
+    display:flex; align-items:center; gap:12px;
+    padding:14px 18px; background:color-mix(in srgb, var(--bg) 86%, transparent);
+    border-bottom:1px solid var(--line);
+    -webkit-backdrop-filter:blur(14px); backdrop-filter:blur(14px);
+  }
+  .topbar .ttl{ font-weight:800; font-size:16px; letter-spacing:-.2px; flex:1; min-width:0; }
+  .iconbtn{
+    border:1px solid var(--line); background:var(--panel2); color:var(--txt);
+    height:34px; min-width:34px; border-radius:11px; font-size:15px; cursor:pointer;
+    display:inline-flex; align-items:center; justify-content:center; padding:0 10px; font-weight:700;
+  }
+  .iconbtn:hover{ border-color:var(--accent); }
+  .seg{ display:inline-flex; border:1px solid var(--line); border-radius:11px; overflow:hidden; }
+  .seg .langbtn{ background:var(--panel2); color:var(--muted); border:none; padding:0 12px; height:34px; cursor:pointer; font-weight:700; font-size:13px; }
+  [data-lang="en"] .seg .langbtn.en, [data-lang="zh"] .seg .langbtn.zh{ background:var(--accent); color:#062018; }
+  .wrap{ max-width:760px; margin:0 auto; padding:26px 22px 80px; }
+  h1{ font-size:26px; line-height:1.2; letter-spacing:-.4px; margin:6px 0 4px; }
+  .meta{ color:var(--muted); font-size:13px; margin:0 0 22px; }
+  h2{ font-size:17px; letter-spacing:-.2px; margin:30px 0 8px; padding-top:8px; }
+  h2 .n{ color:var(--accent); font-variant-numeric:tabular-nums; margin-right:8px; }
+  p, li{ font-size:15px; color:var(--txt); }
+  .muted{ color:var(--muted); }
+  ol.alpha{ padding-left:22px; } ol.alpha>li{ margin:6px 0; }
+  ul{ padding-left:20px; } ul>li{ margin:5px 0; }
+  a{ color:var(--accent2); text-decoration:none; } a:hover{ text-decoration:underline; }
+  .callout{
+    background:var(--panel); border:1px solid var(--line); border-left:3px solid var(--accent);
+    border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px;
+  }
+  .callout.warn{ border-left-color:var(--accent2); }
+  .callout b{ color:var(--txt); }
+  .footer{ margin-top:40px; padding-top:18px; border-top:1px solid var(--line); color:var(--muted); font-size:13px; }
+  .footer a{ color:var(--accent); }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <button class="iconbtn" onclick="goBack()" aria-label="Back">‹</button>
+  <span class="ttl"><span class="l-en">Terms of Use</span><span class="l-zh">使用條款</span></span>
+  <div class="seg" role="group" aria-label="Language">
+    <button class="langbtn en" onclick="setLang('en')">EN</button>
+    <button class="langbtn zh" onclick="setLang('zh')">繁</button>
+  </div>
+  <button class="iconbtn" onclick="toggleTheme()" aria-label="Theme">◐</button>
+</div>
+
+<div class="wrap">
+
+  <!-- ============================== ENGLISH ============================== -->
+  <div class="l-en">
+    <h1>Terms of Use</h1>
+    <p class="meta">MaxSwipe 碌邊張 &nbsp;·&nbsp; Effective / Last updated: 27 June 2026</p>
+    <p class="muted">These Terms of Use (“Terms”) form a legal agreement between you and MaxSwipe 碌邊張 (Hong Kong) (the “App Operator”, “we”, “us”, or “our”) governing your use of the MaxSwipe 碌邊張 mobile application and any related web version (the “App”).</p>
+
+    <div class="callout warn">
+      <b>Please read these Terms carefully.</b> The App is an information and estimation tool only. The rewards, cashback, miles, and other figures it displays are <b>indicative estimates, not offers, guarantees, or financial advice.</b> Always confirm the actual terms, rates, caps, and eligibility with the relevant bank or card issuer before relying on them.
+    </div>
+
+    <h2><span class="n">1.</span>Acceptance of These Terms</h2>
+    <p>By downloading, accessing, or using the App, you agree to be bound by these Terms and by our Privacy Policy. If you do not agree, you must not use the App.</p>
+
+    <h2><span class="n">2.</span>Eligibility</h2>
+    <p>The App is intended for users who are at least 18 years of age and resident in Hong Kong. By using the App, you represent that you meet these requirements.</p>
+
+    <h2><span class="n">3.</span>The Service</h2>
+    <p>3.1 The App helps you compare credit-card rewards and estimate which card may give the best return for a given type of spending, based on card data and reward rules that we compile and the preferences you enter.</p>
+    <p>3.2 The App does not process payments, does not connect to your bank or card accounts, and does not require you to enter card numbers or banking credentials. It is an informational calculator only.</p>
+
+    <h2><span class="n">4.</span>Information for Reference Only — Not Financial Advice</h2>
+    <p>4.1 All content in the App — including reward rates, cashback and mile values, category bonuses, promotions, sign-up offers, and rankings — is provided for general reference and illustrative purposes only.</p>
+    <p>4.2 Nothing in the App constitutes financial, investment, tax, or other professional advice, or a recommendation, solicitation, or offer to apply for, or to use, any credit card or financial product. You are solely responsible for your own financial decisions, and you should seek independent professional advice where appropriate.</p>
+
+    <h2><span class="n">5.</span>Accuracy and Availability of Information</h2>
+    <p>5.1 Reward rules, rates, caps, minimum-spend requirements, eligible merchants, registration conditions, and promotions change frequently and may differ from what is shown in the App. The card data is compiled from publicly available sources and is indicative only, last reviewed as at the date shown in the App.</p>
+    <p>5.2 We do not warrant that any information in the App is accurate, complete, current, or error-free. <b>Before acting on any figure or recommendation, you must verify the actual terms with the relevant bank or card issuer through its official channels.</b></p>
+    <p>5.3 We may modify, suspend, or discontinue any part of the App at any time without notice.</p>
+
+    <h2><span class="n">6.</span>No Affiliation; Trademarks</h2>
+    <p>6.1 We are an independent provider. The App is <b>not affiliated with, endorsed by, sponsored by, or otherwise connected to any bank, card issuer, payment network, or merchant.</b></p>
+    <p>6.2 All bank names, card names, logos, and other trademarks belong to their respective owners and are referred to in the App for identification and descriptive purposes only. Bank badges and card artwork shown in the App are stylised, brand-coloured placeholders and are not the official logos or card images of any institution.</p>
+
+    <h2><span class="n">7.</span>Third-Party Links and Services</h2>
+    <p>The App contains links to third-party websites and services (such as banks’ application pages). We do not control and are not responsible for the content, products, services, or practices of any third party. Your dealings with any third party are solely between you and that third party.</p>
+
+    <h2><span class="n">8.</span>Intellectual Property</h2>
+    <p>8.1 The App, its design, text, graphics, the compiled card database, and all related materials (excluding third-party trademarks) are owned by or licensed to the App Operator and are protected by applicable intellectual-property laws.</p>
+    <p>8.2 We grant you a limited, personal, non-exclusive, non-transferable, revocable licence to use the App for your own personal, non-commercial purposes, subject to these Terms.</p>
+
+    <h2><span class="n">9.</span>Acceptable Use</h2>
+    <p>You agree not to: (a) copy, scrape, extract, or redistribute the App’s data or content for commercial purposes; (b) reverse-engineer, decompile, or attempt to derive the source code of the App except to the extent permitted by law; (c) interfere with or disrupt the App; or (d) use the App for any unlawful purpose or in breach of these Terms.</p>
+
+    <h2><span class="n">10.</span>Your Data and Device</h2>
+    <p>Your profile and preferences are stored locally on your device, as described in our Privacy Policy. You are responsible for your device and for any loss of locally stored data (for example, if you uninstall the App or clear its storage).</p>
+
+    <h2><span class="n">11.</span>Disclaimer of Warranties</h2>
+    <p>To the maximum extent permitted by law, the App is provided on an “as is” and “as available” basis, without warranties of any kind, whether express or implied, including any implied warranties of merchantability, fitness for a particular purpose, accuracy, or non-infringement.</p>
+
+    <h2><span class="n">12.</span>Limitation of Liability</h2>
+    <p>12.1 To the maximum extent permitted by law, the App Operator shall not be liable for any indirect, incidental, special, consequential, or punitive loss, or for any loss of profit, savings, rewards, miles, or opportunity, arising out of or in connection with your use of, or inability to use, the App or any reliance on its content.</p>
+    <p>12.2 Nothing in these Terms excludes or limits any liability that cannot be excluded or limited under the laws of Hong Kong (for example, liability for death or personal injury caused by negligence, or for fraud).</p>
+
+    <h2><span class="n">13.</span>Indemnity</h2>
+    <p>You agree to indemnify and hold harmless the App Operator from any claims, losses, liabilities, and expenses arising out of your misuse of the App or your breach of these Terms.</p>
+
+    <h2><span class="n">14.</span>Changes to These Terms</h2>
+    <p>We may update these Terms from time to time. The “Last updated” date above indicates the latest revision. Your continued use of the App after any change constitutes acceptance of the revised Terms.</p>
+
+    <h2><span class="n">15.</span>Termination</h2>
+    <p>We may suspend or terminate your access to the App at any time if you breach these Terms. You may stop using the App and uninstall it at any time.</p>
+
+    <h2><span class="n">16.</span>General</h2>
+    <p>If any provision of these Terms is held to be invalid or unenforceable, the remaining provisions shall continue in full force and effect. These Terms, together with the Privacy Policy, constitute the entire agreement between you and the App Operator regarding the App.</p>
+
+    <h2><span class="n">17.</span>Governing Law and Jurisdiction</h2>
+    <p>These Terms are governed by and construed in accordance with the laws of the Hong Kong Special Administrative Region, and you submit to the non-exclusive jurisdiction of the Hong Kong courts.</p>
+
+    <h2><span class="n">18.</span>Contact</h2>
+    <p>Questions about these Terms may be sent to <a href="mailto:info@maxswipe.cc">info@maxswipe.cc</a>.</p>
+
+    <div class="footer">
+      © 2026 MaxSwipe 碌邊張. Please also read our Privacy Policy.
+    </div>
+  </div>
+
+  <!-- ============================== 繁體中文 ============================== -->
+  <div class="l-zh">
+    <h1>使用條款</h1>
+    <p class="meta">MaxSwipe 碌邊張 &nbsp;·&nbsp; 生效／最後更新日期：2026年6月27日</p>
+    <p class="muted">本使用條款（下稱「本條款」）構成你與 MaxSwipe 碌邊張（香港）（下稱「應用程式營運者」、「我們」或「本方」）之間的法律協議，規管你對 MaxSwipe 碌邊張 流動應用程式及任何相關網頁版本（下稱「本應用程式」）的使用。</p>
+
+    <div class="callout warn">
+      <b>請仔細閱讀本條款。</b>本應用程式僅屬資訊及估算工具。它所顯示的獎賞、現金回贈、里數及其他數字，均屬<b>指示性估算，並非要約、保證或財務意見。</b>在依賴任何數字前，請務必向有關銀行或發卡機構確認實際條款、回贈率、上限及申請資格。
+    </div>
+
+    <h2><span class="n">1.</span>接納本條款</h2>
+    <p>當你下載、存取或使用本應用程式，即表示你同意受本條款及我們的《私隱政策》約束。如你不同意，則不得使用本應用程式。</p>
+
+    <h2><span class="n">2.</span>使用資格</h2>
+    <p>本應用程式供年滿 18 歲並居於香港的使用者使用。使用本應用程式，即表示你聲明你符合上述條件。</p>
+
+    <h2><span class="n">3.</span>服務內容</h2>
+    <p>3.1 本應用程式根據我們整理的信用卡資料及獎賞規則，以及你所輸入的偏好，協助你比較信用卡獎賞，並估算就某類消費而言哪張卡可能帶來最佳回報。</p>
+    <p>3.2 本應用程式不會處理付款、不會連接你的銀行或信用卡帳戶，亦不要求你輸入信用卡號碼或銀行登入憑證。它僅屬資訊性計算工具。</p>
+
+    <h2><span class="n">4.</span>資料僅供參考 — 並非財務意見</h2>
+    <p>4.1 本應用程式內的所有內容——包括獎賞率、現金回贈及里數價值、類別額外獎賞、優惠、迎新獎賞及排名——僅供一般參考及說明用途。</p>
+    <p>4.2 本應用程式內的任何內容均不構成財務、投資、稅務或其他專業意見，亦不構成任何申請或使用任何信用卡或金融產品的推薦、招攬或要約。你須就自己的財務決定全權負責，並應在適當情況下尋求獨立專業意見。</p>
+
+    <h2><span class="n">5.</span>資料的準確性及可用性</h2>
+    <p>5.1 獎賞規則、回贈率、上限、最低消費要求、合資格商戶、登記條件及優惠經常變動，並可能與本應用程式所顯示者有別。卡類資料乃整理自公開來源，僅屬指示性質，並以本應用程式所示日期為最後檢視日期。</p>
+    <p>5.2 我們不保證本應用程式內任何資料屬準確、完整、最新或無誤。<b>在依據任何數字或推薦行事之前，你必須透過有關銀行或發卡機構的官方渠道核實實際條款。</b></p>
+    <p>5.3 我們可隨時修改、暫停或終止本應用程式的任何部分，恕不另行通知。</p>
+
+    <h2><span class="n">6.</span>並無關聯；商標</h2>
+    <p>6.1 我們是獨立的服務提供者。本應用程式<b>並不與任何銀行、發卡機構、支付網絡或商戶有關聯，亦未獲其認可、贊助或以其他方式與其相關。</b></p>
+    <p>6.2 所有銀行名稱、信用卡名稱、標誌及其他商標均屬其各自擁有人所有，於本應用程式中提及僅作識別及描述用途。本應用程式所顯示的銀行徽章及信用卡圖像，均為風格化、以品牌顏色製作的佔位圖，並非任何機構的官方標誌或信用卡圖像。</p>
+
+    <h2><span class="n">7.</span>第三方連結及服務</h2>
+    <p>本應用程式載有指向第三方網站及服務的連結（例如銀行的申請頁面）。我們不控制亦不對任何第三方的內容、產品、服務或慣例負責。你與任何第三方的往來，純屬你與該第三方之間的事宜。</p>
+
+    <h2><span class="n">8.</span>知識產權</h2>
+    <p>8.1 本應用程式及其設計、文字、圖像、整理而成的卡類資料庫及所有相關材料（第三方商標除外），均由應用程式營運者擁有或獲授權使用，並受適用知識產權法律保護。</p>
+    <p>8.2 在符合本條款的前提下，我們授予你有限、個人、非專屬、不可轉讓及可撤銷的授權，供你為自己的個人非商業用途使用本應用程式。</p>
+
+    <h2><span class="n">9.</span>合理使用</h2>
+    <p>你同意不會：(a) 為商業用途複製、抓取、擷取或再分發本應用程式的資料或內容；(b) 對本應用程式進行逆向工程、反編譯或試圖取得其源代碼（法律允許的範圍除外）；(c) 干擾或破壞本應用程式；或 (d) 將本應用程式用於任何違法用途或違反本條款的用途。</p>
+
+    <h2><span class="n">10.</span>你的資料及裝置</h2>
+    <p>如我們的《私隱政策》所述，你的個人檔案及偏好設定儲存於你的裝置本機。你須就你的裝置及任何本機儲存資料的遺失（例如你解除安裝本應用程式或清除其儲存空間）負責。</p>
+
+    <h2><span class="n">11.</span>免責聲明</h2>
+    <p>在法律允許的最大範圍內，本應用程式以「現狀」及「現有」基礎提供，不附帶任何明示或默示的保證，包括任何關於適銷性、特定用途適用性、準確性或不侵權的默示保證。</p>
+
+    <h2><span class="n">12.</span>責任限制</h2>
+    <p>12.1 在法律允許的最大範圍內，應用程式營運者均毋須就因你使用或無法使用本應用程式，或因依賴其內容而引起或與之相關的任何間接、附帶、特殊、相應或懲罰性損失，或任何利潤、儲蓄、獎賞、里數或機會的損失負責。</p>
+    <p>12.2 本條款中的任何內容，概不排除或限制根據香港法律不可排除或限制的任何法律責任（例如因疏忽導致的死亡或人身傷害的責任，或欺詐的責任）。</p>
+
+    <h2><span class="n">13.</span>彌償</h2>
+    <p>你同意就因你誤用本應用程式或違反本條款而引起的任何申索、損失、法律責任及開支，向應用程式營運者作出彌償並使其免受損害。</p>
+
+    <h2><span class="n">14.</span>本條款的變更</h2>
+    <p>我們可能會不時更新本條款。上方的「最後更新」日期顯示最近一次的修訂。你在任何變更後繼續使用本應用程式，即構成接納經修訂的條款。</p>
+
+    <h2><span class="n">15.</span>終止</h2>
+    <p>如你違反本條款，我們可隨時暫停或終止你對本應用程式的存取。你亦可隨時停止使用並解除安裝本應用程式。</p>
+
+    <h2><span class="n">16.</span>一般條文</h2>
+    <p>倘本條款任何條文被裁定為無效或不可執行，其餘條文仍具完全效力。本條款連同《私隱政策》，構成你與應用程式營運者就本應用程式所訂立的完整協議。</p>
+
+    <h2><span class="n">17.</span>管轄法律及司法管轄權</h2>
+    <p>本條款受香港特別行政區法律管轄並據其詮釋，你並服從香港法院的非專屬司法管轄權。</p>
+
+    <h2><span class="n">18.</span>聯絡</h2>
+    <p>有關本條款的查詢，可電郵至 <a href="mailto:info@maxswipe.cc">info@maxswipe.cc</a>。</p>
+
+    <div class="footer">
+      © 2026 MaxSwipe 碌邊張。請同時閱讀我們的《私隱政策》。
+    </div>
+  </div>
+
+</div>
+
+<script>
+function setLang(l){
+  var r=document.documentElement;
+  r.setAttribute('data-lang', l);
+  r.setAttribute('lang', l==='zh'?'zh-Hant':'en');
+  try{ localStorage.setItem('hkcc_lang', l==='zh'?'zh-HK':'en'); }catch(e){}
+}
+function toggleTheme(){
+  var r=document.documentElement;
+  var t=r.getAttribute('data-theme')==='light'?'dark':'light';
+  r.setAttribute('data-theme',t);
+  try{ localStorage.setItem('hkcc_theme',t); }catch(e){}
+}
+function goBack(){ if(history.length>1){ history.back(); } else { location.href='index.html'; } }
+</script>
+</body>
+</html>

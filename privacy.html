@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Privacy Policy · 私隱政策 — MaxSwipe 碌邊張</title>
+<script>
+/* Set theme + language ASAP to avoid flash. Reads ?lang/?theme, else localStorage, else defaults. */
+(function(){
+  var p = new URLSearchParams(location.search);
+  var lang = p.get('lang'); if(!lang){ try{ lang = localStorage.getItem('hkcc_lang'); }catch(e){} }
+  lang = (lang === 'zh-HK' || lang === 'zh') ? 'zh' : 'en';
+  var theme = p.get('theme'); if(!theme){ try{ theme = localStorage.getItem('hkcc_theme'); }catch(e){} }
+  theme = (theme === 'light') ? 'light' : 'dark';
+  var r = document.documentElement;
+  r.setAttribute('data-lang', lang);
+  r.setAttribute('data-theme', theme);
+  r.setAttribute('lang', lang === 'zh' ? 'zh-Hant' : 'en');
+  if(p.get('embed') === '1') r.setAttribute('data-embed','1'); /* shown inside landing modal */
+})();
+</script>
+<style>
+  :root{
+    --bg:#0f1115; --panel:#171a21; --panel2:#1f2430; --line:#2a3140;
+    --txt:#e8ecf3; --muted:#9aa4b5; --accent:#37d39b; --accent2:#4d8dff;
+  }
+  [data-theme="light"]{
+    --bg:#eceff4; --panel:#ffffff; --panel2:#f5f7fb; --line:#e3e7ef;
+    --txt:#171c24; --muted:#6a7484; --accent:#13a673; --accent2:#2f6dd0;
+  }
+  *{ box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  html,body{ margin:0; padding:0; }
+  body{
+    background:var(--bg); color:var(--txt);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue","PingFang HK","Microsoft JhengHei",sans-serif;
+    line-height:1.65; -webkit-font-smoothing:antialiased;
+    transition:background .3s ease, color .3s ease;
+  }
+  /* language visibility */
+  [data-lang="en"] .l-zh{ display:none; }
+  [data-lang="zh"] .l-en{ display:none; }
+  /* embed mode: hide standalone chrome when shown inside the landing-page modal */
+  [data-embed] .topbar{ display:none; }
+  [data-embed] .wrap{ padding-top:22px; }
+
+  /* top bar */
+  .topbar{
+    position:sticky; top:0; z-index:20;
+    display:flex; align-items:center; gap:12px;
+    padding:14px 18px; background:color-mix(in srgb, var(--bg) 86%, transparent);
+    border-bottom:1px solid var(--line);
+    -webkit-backdrop-filter:blur(14px); backdrop-filter:blur(14px);
+  }
+  .topbar .ttl{ font-weight:800; font-size:16px; letter-spacing:-.2px; flex:1; min-width:0; }
+  .iconbtn{
+    border:1px solid var(--line); background:var(--panel2); color:var(--txt);
+    height:34px; min-width:34px; border-radius:11px; font-size:15px; cursor:pointer;
+    display:inline-flex; align-items:center; justify-content:center; padding:0 10px; font-weight:700;
+  }
+  .iconbtn:hover{ border-color:var(--accent); }
+  .seg{ display:inline-flex; border:1px solid var(--line); border-radius:11px; overflow:hidden; }
+  .seg .langbtn{ background:var(--panel2); color:var(--muted); border:none; padding:0 12px; height:34px; cursor:pointer; font-weight:700; font-size:13px; }
+  [data-lang="en"] .seg .langbtn.en, [data-lang="zh"] .seg .langbtn.zh{ background:var(--accent); color:#062018; }
+
+  /* content */
+  .wrap{ max-width:760px; margin:0 auto; padding:26px 22px 80px; }
+  h1{ font-size:26px; line-height:1.2; letter-spacing:-.4px; margin:6px 0 4px; }
+  .meta{ color:var(--muted); font-size:13px; margin:0 0 22px; }
+  h2{ font-size:17px; letter-spacing:-.2px; margin:30px 0 8px; padding-top:8px; }
+  h2 .n{ color:var(--accent); font-variant-numeric:tabular-nums; margin-right:8px; }
+  p, li{ font-size:15px; color:var(--txt); }
+  .muted{ color:var(--muted); }
+  ol.alpha{ padding-left:22px; } ol.alpha>li{ margin:6px 0; }
+  ul{ padding-left:20px; } ul>li{ margin:5px 0; }
+  a{ color:var(--accent2); text-decoration:none; } a:hover{ text-decoration:underline; }
+  .callout{
+    background:var(--panel); border:1px solid var(--line); border-left:3px solid var(--accent);
+    border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px;
+  }
+  .callout b{ color:var(--txt); }
+  .footer{ margin-top:40px; padding-top:18px; border-top:1px solid var(--line); color:var(--muted); font-size:13px; }
+  .footer a{ color:var(--accent); }
+  hr.soft{ border:none; border-top:1px solid var(--line); margin:26px 0; }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <button class="iconbtn" onclick="goBack()" aria-label="Back">‹</button>
+  <span class="ttl"><span class="l-en">Privacy Policy</span><span class="l-zh">私隱政策</span></span>
+  <div class="seg" role="group" aria-label="Language">
+    <button class="langbtn en" onclick="setLang('en')">EN</button>
+    <button class="langbtn zh" onclick="setLang('zh')">繁</button>
+  </div>
+  <button class="iconbtn" onclick="toggleTheme()" aria-label="Theme">◐</button>
+</div>
+
+<div class="wrap">
+
+  <!-- ============================== ENGLISH ============================== -->
+  <div class="l-en">
+    <h1>Privacy Policy</h1>
+    <p class="meta">MaxSwipe 碌邊張 &nbsp;·&nbsp; Effective / Last updated: 27 June 2026</p>
+    <p class="muted"><b>Data User:</b> MaxSwipe 碌邊張 (Hong Kong) (the “App Operator”, “we”, “us”, or “our”).</p>
+
+    <div class="callout">
+      This Privacy Policy (“Policy”) explains how we handle information in connection with the <b>MaxSwipe 碌邊張</b> mobile application and any related web version (collectively, the “App”). It is prepared having regard to the <b>Personal Data (Privacy) Ordinance (Cap. 486) of the Laws of Hong Kong</b> (the “PDPO”) and the six Data Protection Principles (“DPPs”) thereunder. Please read it together with our Terms of Use.
+    </div>
+
+    <h2><span class="n">1.</span>Summary (Plain Language)</h2>
+    <p>The App is a credit-card rewards calculator. <b>We do not operate user accounts, and we do not collect, transmit, or store your personal data on our servers.</b> Everything you enter — the cards you hold, your reward preferences, your language and appearance settings — is stored <b>only on your own device</b> and never sent to us. We do not track you, we do not show advertising, and we do not use third-party analytics. The sections below set out the detail.</p>
+
+    <h2><span class="n">2.</span>Scope and Acceptance</h2>
+    <ol class="alpha" type="a">
+      <li>This Policy applies to your access to and use of the App.</li>
+      <li>By downloading, accessing, or using the App, you acknowledge that you have read and understood this Policy. If you do not agree with it, please do not use the App.</li>
+      <li>This Policy does not apply to any third-party websites, services, or applications that the App may link to (including the websites of banks and card issuers), each of which is governed by its own privacy policy. See Section 9.</li>
+    </ol>
+
+    <h2><span class="n">3.</span>Information We Collect</h2>
+    <p><b>3.1 Personal data we collect on our servers: none.</b> The App has no login, no registration, and no back-end account system. We do not ask for, and do not receive, your name, contact details, identity-document numbers, financial account numbers, card numbers, or any other directly identifying information.</p>
+    <p><b>3.2 Information stored locally on your device.</b> To make the App work, the following information is stored locally on your device (for example, in browser <code>localStorage</code> or the equivalent application storage on iOS/Android) and remains under your control:</p>
+    <ol class="alpha" type="a">
+      <li>the credit cards or card products you select as “your cards”;</li>
+      <li>your reward preferences (for example, cashback versus miles, and your mile valuation);</li>
+      <li>your language preference (English or Traditional Chinese) and appearance setting (light or dark theme).</li>
+    </ol>
+    <p>This information does not leave your device through the App and is not accessible to us.</p>
+    <p><b>3.3 Calculation inputs.</b> Amounts, spending channels, and categories you enter into the calculator are processed in-memory on your device to generate results and are not retained by us.</p>
+    <p><b>3.4 Platform and diagnostic data.</b> When the App is distributed through the Apple App Store or Google Play, the operating system and app-store platform may collect limited technical or diagnostic information (such as crash logs, device type, or operating-system version) in accordance with <b>Apple’s</b> and <b>Google’s</b> own privacy policies. Such collection is carried out by those platforms as independent data controllers, not by us, and is governed by their respective terms.</p>
+
+    <h2><span class="n">4.</span>How and Why We Use Information (DPP1 — Purpose and Manner of Collection)</h2>
+    <p>The on-device information described in Section 3.2 is used solely to:</p>
+    <ol class="alpha" type="a">
+      <li>display and rank the cards relevant to your spending;</li>
+      <li>calculate and present estimated rewards; and</li>
+      <li>remember your preferences so you do not have to re-enter them.</li>
+    </ol>
+    <p>We do not use any information for profiling, credit assessment, automated decision-making with legal effect, or direct marketing.</p>
+
+    <h2><span class="n">5.</span>Direct Marketing (PDPO, sections 35A–35M)</h2>
+    <p>We do not use your personal data for direct marketing, and we do not provide your personal data to any third party for direct marketing purposes. As we do not collect personal data, no opt-out is required; however, we will not introduce any direct-marketing use without first obtaining your consent in the manner required by the PDPO.</p>
+
+    <h2><span class="n">6.</span>Disclosure and Transfer of Data (DPP3 — Use Limitation)</h2>
+    <p>6.1 Because the App does not collect personal data on our servers, we do not sell, rent, share, or otherwise disclose your personal data to any third party.</p>
+    <p>6.2 We may disclose information only where required to do so by law, by a court order, or by a lawful request from a competent regulatory or law-enforcement authority in Hong Kong or another applicable jurisdiction.</p>
+
+    <h2><span class="n">7.</span>Cross-Border Data Transfer</h2>
+    <p>The App does not transfer your personal data outside Hong Kong, because it does not collect such data on our servers. Should this position change in the future, any cross-border transfer of personal data would be carried out consistently with the PDPO (including section 33 thereof, to the extent in force) and we would update this Policy accordingly.</p>
+
+    <h2><span class="n">8.</span>Data Security (DPP4)</h2>
+    <p>8.1 Information stored locally on your device is protected by the security features of your own device and operating system (such as device passcodes, biometric locks, and platform sandboxing). You are responsible for maintaining the security of your device.</p>
+    <p>8.2 While we take reasonable steps to design the App so that it does not unnecessarily expose information, no method of electronic storage is completely secure, and we cannot guarantee absolute security of information held on your device.</p>
+
+    <h2><span class="n">9.</span>Third-Party Links and Services</h2>
+    <p>9.1 The App contains links to third-party websites, including those of banks, card issuers, and merchants (for example, “Apply” links). These are provided for your convenience only.</p>
+    <p>9.2 We do not control, and are not responsible for, the content, privacy practices, or data handling of any third-party website or service. We encourage you to review the privacy policy of any third party before providing it with your personal data.</p>
+
+    <h2><span class="n">10.</span>Children’s Privacy</h2>
+    <p>The App is not directed at children under the age of 18, and we do not knowingly collect personal data from children. As the App collects no personal data on our servers, no special collection in respect of children occurs.</p>
+
+    <h2><span class="n">11.</span>Data Retention (DPP2) and Your Control</h2>
+    <p>11.1 As we hold no personal data about you, we have no server-side data to retain or erase.</p>
+    <p>11.2 You remain in full control of the information stored on your device. You may delete it at any time by clearing the App’s data or storage through your device or browser settings, or by uninstalling the App. Doing so will remove your saved cards and preferences.</p>
+
+    <h2><span class="n">12.</span>Your Rights Under the PDPO (DPP6 — Access and Correction)</h2>
+    <p>12.1 The PDPO gives individuals the right to request access to, and correction of, their personal data held by a data user. Because we do not hold any personal data about you, there is ordinarily no data for us to provide or correct; the information that exists is held locally on your device and is already accessible to and editable by you within the App.</p>
+    <p>12.2 If you nevertheless believe we hold personal data about you, you may make a data access or data correction request by contacting us using the details in Section 16. We will respond in accordance with the PDPO.</p>
+
+    <h2><span class="n">13.</span>Cookies and Similar Technologies (Web Version)</h2>
+    <p>Any web version of the App uses local storage strictly to remember the preferences described in Section 3.2. It does not use advertising cookies, cross-site trackers, or third-party analytics cookies.</p>
+
+    <h2><span class="n">14.</span>App Store and Platform Disclosures</h2>
+    <p>In line with platform requirements, our <b>Apple App Store “App Privacy”</b> label and our <b>Google Play “Data Safety”</b> disclosures reflect the practices in this Policy — namely, that no data is collected by us and no data is used to track you. We do not use App Tracking Transparency tracking, as we perform no tracking.</p>
+
+    <h2><span class="n">15.</span>Changes to This Policy</h2>
+    <p>We may update this Policy from time to time to reflect changes in the App, the law, or regulatory guidance. The “Last updated” date at the top will indicate when the Policy was last revised. Material changes will be brought to your attention within the App where reasonably practicable. Your continued use of the App after any change constitutes acceptance of the revised Policy.</p>
+
+    <h2><span class="n">16.</span>Contact Us</h2>
+    <p>If you have any questions about this Policy or wish to exercise any right under the PDPO, please contact us:</p>
+    <ul>
+      <li><b>Email:</b> <a href="mailto:info@maxswipe.cc">info@maxswipe.cc</a></li>
+      <li><b>Operator:</b> MaxSwipe 碌邊張 (Hong Kong)</li>
+    </ul>
+    <p>You also have the right to lodge a complaint with the <b>Office of the Privacy Commissioner for Personal Data, Hong Kong (PCPD)</b> — <a href="https://www.pcpd.org.hk" target="_blank" rel="noopener">www.pcpd.org.hk</a>.</p>
+
+    <h2><span class="n">17.</span>Governing Law</h2>
+    <p>This Policy is governed by and construed in accordance with the laws of the Hong Kong Special Administrative Region, and any dispute arising out of or in connection with it shall be subject to the non-exclusive jurisdiction of the Hong Kong courts.</p>
+
+    <div class="footer">
+      © 2026 MaxSwipe 碌邊張. This Policy addresses privacy only; please also read our Terms of Use.
+    </div>
+  </div>
+
+  <!-- ============================== 繁體中文 ============================== -->
+  <div class="l-zh">
+    <h1>私隱政策</h1>
+    <p class="meta">MaxSwipe 碌邊張 &nbsp;·&nbsp; 生效／最後更新日期：2026年6月27日</p>
+    <p class="muted"><b>資料使用者：</b>MaxSwipe 碌邊張（香港）（下稱「應用程式營運者」、「我們」或「本方」）。</p>
+
+    <div class="callout">
+      本私隱政策（下稱「本政策」）說明我們在 <b>MaxSwipe 碌邊張</b> 流動應用程式及任何相關網頁版本（統稱「本應用程式」）中如何處理資料。本政策乃參照香港法例第 486 章《<b>個人資料（私隱）條例</b>》（下稱「私隱條例」）及其下六項保障資料原則（下稱「保障資料原則」）而擬備。請與我們的《使用條款》一併閱讀。
+    </div>
+
+    <h2><span class="n">1.</span>摘要（淺白說明）</h2>
+    <p>本應用程式是一個信用卡獎賞計算工具。<b>我們不設用戶帳戶，亦不會在我們的伺服器上收集、傳輸或儲存你的個人資料。</b>你輸入的一切資料——你持有的信用卡、你的獎賞偏好、你的語言及外觀設定——均<b>只儲存於你自己的裝置上</b>，絕不會傳送給我們。我們不會追蹤你、不會展示廣告，亦不會使用任何第三方分析工具。詳情載於以下各節。</p>
+
+    <h2><span class="n">2.</span>適用範圍及接納</h2>
+    <ol class="alpha" type="a">
+      <li>本政策適用於你對本應用程式的存取及使用。</li>
+      <li>當你下載、存取或使用本應用程式，即表示你確認已閱讀並理解本政策。如你不同意本政策，請勿使用本應用程式。</li>
+      <li>本政策不適用於本應用程式可能連結至的任何第三方網站、服務或應用程式（包括銀行及發卡機構的網站），該等網站各自受其本身的私隱政策規管。詳見第 9 節。</li>
+    </ol>
+
+    <h2><span class="n">3.</span>我們收集的資料</h2>
+    <p><b>3.1 我們在伺服器上收集的個人資料：沒有。</b>本應用程式沒有登入、沒有註冊，亦沒有後端帳戶系統。我們不會要求、亦不會接收你的姓名、聯絡資料、身分證明文件號碼、金融帳戶號碼、信用卡號碼或任何其他可直接辨識身分的資料。</p>
+    <p><b>3.2 儲存於你裝置上的本機資料。</b>為使本應用程式運作，以下資料會儲存於你的裝置本機（例如瀏覽器的 <code>localStorage</code> 或 iOS／Android 上的對應應用程式儲存空間），並由你自行掌控：</p>
+    <ol class="alpha" type="a">
+      <li>你選定為「我的信用卡」的信用卡或卡類產品；</li>
+      <li>你的獎賞偏好（例如現金回贈或里數，以及你對里數的估值）；</li>
+      <li>你的語言偏好（英文或繁體中文）及外觀設定（淺色或深色主題）。</li>
+    </ol>
+    <p>該等資料不會透過本應用程式離開你的裝置，我們亦無法存取。</p>
+    <p><b>3.3 計算輸入內容。</b>你在計算工具中輸入的金額、消費渠道及類別，會在你的裝置上即時處理以生成結果，我們並不會保留。</p>
+    <p><b>3.4 平台及診斷資料。</b>當本應用程式透過 Apple App Store 或 Google Play 發佈時，作業系統及應用程式商店平台可能會按照 <b>Apple</b> 及 <b>Google</b> 各自的私隱政策，收集有限的技術或診斷資料（例如當機紀錄、裝置型號或作業系統版本）。該等收集由上述平台以獨立資料控制者身分進行，而非由我們進行，並受其各自的條款規管。</p>
+
+    <h2><span class="n">4.</span>我們如何及為何使用資料（保障資料原則第 1 條 — 收集目的及方式）</h2>
+    <p>第 3.2 節所述的本機資料僅用於：</p>
+    <ol class="alpha" type="a">
+      <li>顯示並排序與你消費相關的信用卡；</li>
+      <li>計算並呈現估算獎賞；以及</li>
+      <li>記住你的偏好，使你毋須重複輸入。</li>
+    </ol>
+    <p>我們不會將任何資料用於用戶剖析、信用評估、具法律效力的自動化決策或直接促銷。</p>
+
+    <h2><span class="n">5.</span>直接促銷（私隱條例第 35A 至 35M 條）</h2>
+    <p>我們不會將你的個人資料用於直接促銷，亦不會將你的個人資料提供予任何第三方作直接促銷用途。由於我們並不收集個人資料，故毋須提供拒絕選項；然而，我們不會在未按私隱條例所規定方式取得你的同意前，引入任何直接促銷用途。</p>
+
+    <h2><span class="n">6.</span>資料的披露及轉移（保障資料原則第 3 條 — 使用限制）</h2>
+    <p>6.1 由於本應用程式並不會在我們的伺服器上收集個人資料，我們不會出售、出租、分享或以其他方式向任何第三方披露你的個人資料。</p>
+    <p>6.2 我們僅在法律要求、法院命令，或香港或其他適用司法管轄區的主管監管或執法機關提出合法要求時，才會披露資料。</p>
+
+    <h2><span class="n">7.</span>跨境資料轉移</h2>
+    <p>由於本應用程式並不會在我們的伺服器上收集你的個人資料，故不會將你的個人資料轉移至香港以外地方。倘日後情況有變，任何個人資料的跨境轉移將按私隱條例（包括其第 33 條，以其生效範圍為限）一致地進行，我們亦會相應更新本政策。</p>
+
+    <h2><span class="n">8.</span>資料保安（保障資料原則第 4 條）</h2>
+    <p>8.1 儲存於你裝置本機的資料，受你自己裝置及作業系統的保安功能（例如裝置密碼、生物特徵鎖及平台沙盒機制）保護。你有責任維護你裝置的保安。</p>
+    <p>8.2 雖然我們會採取合理步驟設計本應用程式，以免不必要地暴露資料，但任何電子儲存方式皆非絕對安全，我們無法保證儲存於你裝置上的資料絕對安全。</p>
+
+    <h2><span class="n">9.</span>第三方連結及服務</h2>
+    <p>9.1 本應用程式載有指向第三方網站的連結，包括銀行、發卡機構及商戶的網站（例如「申請」連結）。該等連結僅為方便你而提供。</p>
+    <p>9.2 我們不控制、亦不對任何第三方網站或服務的內容、私隱慣例或資料處理負責。我們建議你在向任何第三方提供個人資料前，先行查閱其私隱政策。</p>
+
+    <h2><span class="n">10.</span>兒童私隱</h2>
+    <p>本應用程式並非以未滿 18 歲的兒童為對象，我們亦不會在知情下收集兒童的個人資料。由於本應用程式不會在我們的伺服器上收集任何個人資料，故不會就兒童作出任何特別收集。</p>
+
+    <h2><span class="n">11.</span>資料保留（保障資料原則第 2 條）及你的掌控權</h2>
+    <p>11.1 由於我們並不持有任何關於你的個人資料，我們沒有任何伺服器端資料需要保留或刪除。</p>
+    <p>11.2 你對儲存於你裝置上的資料保有完全掌控權。你可隨時透過你裝置或瀏覽器的設定清除本應用程式的資料或儲存空間，或解除安裝本應用程式，以刪除該等資料。此舉將移除你已儲存的信用卡及偏好設定。</p>
+
+    <h2><span class="n">12.</span>你在私隱條例下的權利（保障資料原則第 6 條 — 查閱及更正）</h2>
+    <p>12.1 私隱條例賦予個人權利，可要求查閱及更正資料使用者所持有關於該個人的個人資料。由於我們並不持有任何關於你的個人資料，故一般而言我們並無資料可供提供或更正；現有的資料儲存於你裝置本機，並已可由你在本應用程式內存取及編輯。</p>
+    <p>12.2 倘你仍認為我們持有關於你的個人資料，你可按第 16 節的聯絡方式向我們提出查閱資料或更正資料的要求。我們將按私隱條例作出回應。</p>
+
+    <h2><span class="n">13.</span>Cookie 及類似技術（網頁版本）</h2>
+    <p>本應用程式的任何網頁版本，僅使用本機儲存以記住第 3.2 節所述的偏好設定。它不會使用廣告 Cookie、跨網站追蹤器或第三方分析 Cookie。</p>
+
+    <h2><span class="n">14.</span>應用程式商店及平台披露</h2>
+    <p>按照平台要求，我們的 <b>Apple App Store「App 私隱」</b>標籤及 <b>Google Play「資料安全」</b>披露，均反映本政策所載的慣例——即我們不收集任何資料，亦不使用任何資料追蹤你。由於我們並不進行追蹤，故我們不使用「App 追蹤透明度」（App Tracking Transparency）追蹤。</p>
+
+    <h2><span class="n">15.</span>本政策的變更</h2>
+    <p>我們可能會不時更新本政策，以反映本應用程式、法律或監管指引的變化。頁首的「最後更新」日期會顯示本政策最後修訂的時間。在合理可行的情況下，我們會於本應用程式內提請你注意重大變更。你在任何變更後繼續使用本應用程式，即構成接納經修訂的政策。</p>
+
+    <h2><span class="n">16.</span>聯絡我們</h2>
+    <p>如你對本政策有任何疑問，或希望行使私隱條例下的任何權利，請聯絡我們：</p>
+    <ul>
+      <li><b>電郵：</b><a href="mailto:info@maxswipe.cc">info@maxswipe.cc</a></li>
+      <li><b>營運者：</b>MaxSwipe 碌邊張（香港）</li>
+    </ul>
+    <p>你亦有權向<b>香港個人資料私隱專員公署（PCPD）</b>提出投訴 — <a href="https://www.pcpd.org.hk" target="_blank" rel="noopener">www.pcpd.org.hk</a>。</p>
+
+    <h2><span class="n">17.</span>管轄法律</h2>
+    <p>本政策受香港特別行政區法律管轄並據其詮釋，因本政策引起或與其有關的任何爭議，均受香港法院的非專屬司法管轄權管轄。</p>
+
+    <div class="footer">
+      © 2026 MaxSwipe 碌邊張。本政策僅涉及私隱事宜；請同時閱讀我們的《使用條款》。
+    </div>
+  </div>
+
+</div>
+
+<script>
+function setLang(l){
+  var r=document.documentElement;
+  r.setAttribute('data-lang', l);
+  r.setAttribute('lang', l==='zh'?'zh-Hant':'en');
+  try{ localStorage.setItem('hkcc_lang', l==='zh'?'zh-HK':'en'); }catch(e){}
+}
+function toggleTheme(){
+  var r=document.documentElement;
+  var t=r.getAttribute('data-theme')==='light'?'dark':'light';
+  r.setAttribute('data-theme',t);
+  try{ localStorage.setItem('hkcc_theme',t); }catch(e){}
+}
+function goBack(){ if(history.length>1){ history.back(); } else { location.href='index.html'; } }
+</script>
+</body>
+</html>
